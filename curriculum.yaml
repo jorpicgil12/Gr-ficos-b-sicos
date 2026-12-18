@@ -1,0 +1,51 @@
+# tier: core | extended | optional. Las horas son una estimación inicial: ajústalas con tu ritmo real.
+# track: mat (matemáticas) | est (estadística) | prog (programación)
+# "POR DEFINIR" = hueco de bibliografía que aún no tiene libro asignado.
+
+# --- Matemáticas ---
+- {id: M1.1, track: mat, name: "Límites, continuidad y derivadas (una variable)", resource: "Stewart cap. 2-3", hours: 8, tier: core}
+- {id: M1.2, track: mat, name: "Integrales y fórmula de Taylor", resource: "Stewart cap. 5, 7 y 11", hours: 10, tier: core, prereqs: [M1.1]}
+- {id: M2.1, track: mat, name: "Matrices, determinante, rango y sistemas lineales", resource: "Axler cap. 1-3 (+ determinante)", hours: 12, tier: core}
+- {id: M2.2, track: mat, name: "Autovalores, diagonalización y formas cuadráticas", resource: "Axler cap. 5-7", hours: 14, tier: core, prereqs: [M2.1]}
+- {id: M3.1, track: mat, name: "Topología de Rⁿ y sucesiones", resource: "Abbott cap. 1-3", hours: 16, tier: core, prereqs: [M1.1]}
+- {id: M3.2, track: mat, name: "Límites y continuidad de funciones (Weierstrass)", resource: "Abbott cap. 4", hours: 8, tier: core, prereqs: [M3.1]}
+- {id: M4.1, track: mat, name: "Derivadas parciales, gradiente y diferenciabilidad", resource: "Stewart cap. 14 / Apostol", hours: 10, tier: core, prereqs: [M1.1, M2.1]}
+- {id: M4.2, track: mat, name: "Taylor multivariable e integración múltiple", resource: "Stewart cap. 14-15", hours: 8, tier: core, prereqs: [M4.1, M1.2]}
+- {id: M4.3, track: mat, name: "Funciones inversa e implícita (aplicación IS-LM)", resource: "Apostol (Mathematical Analysis)", hours: 8, tier: core, prereqs: [M4.1, M3.2]}
+- {id: M4.4, track: mat, name: "Convexidad y cuasi-concavidad", resource: "Sundaram cap. 7-8", hours: 10, tier: core, prereqs: [M4.1]}
+- {id: M5.1, track: mat, name: "Optimización sin restricciones (MCO)", resource: "Sundaram cap. 4", hours: 8, tier: core, prereqs: [M4.2, M2.2]}
+- {id: M5.2, track: mat, name: "Restricciones de igualdad (Lagrange)", resource: "Sundaram cap. 5", hours: 10, tier: core, prereqs: [M5.1, M4.3]}
+- {id: M5.3, track: mat, name: "Restricciones de desigualdad (Kuhn-Tucker)", resource: "Sundaram cap. 6", hours: 10, tier: core, prereqs: [M5.2, M4.4]}
+- {id: M6.1, track: mat, name: "Ecuaciones en diferencias", resource: "POR DEFINIR (hueco)", hours: 12, tier: core, prereqs: [M2.2]}
+- {id: M6.2, track: mat, name: "Sistemas de ecuaciones en diferencias", resource: "POR DEFINIR (hueco)", hours: 10, tier: core, prereqs: [M6.1]}
+- {id: M6.3, track: mat, name: "Ecuaciones diferenciales", resource: "Tenenbaum y Pollard", hours: 14, tier: core, prereqs: [M1.2]}
+- {id: M6.4, track: mat, name: "Sistemas de ecuaciones diferenciales", resource: "Tenenbaum y Pollard", hours: 10, tier: core, prereqs: [M6.3, M2.2]}
+- {id: M7.1, track: mat, name: "Espacios métricos y completitud", resource: "Abbott cap. 3 / Apostol", hours: 12, tier: extended, prereqs: [M3.2]}
+- {id: M7.2, track: mat, name: "Integral de Riemann e impropia", resource: "Abbott cap. 7", hours: 8, tier: extended, prereqs: [M3.2, M1.2]}
+- {id: M7.3, track: mat, name: "Sucesiones y series de funciones", resource: "Abbott cap. 6", hours: 10, tier: extended, prereqs: [M7.2]}
+- {id: M7.4, track: mat, name: "Teorema del máximo, puntos fijos y correspondencias", resource: "Sundaram cap. 9 + Apostol", hours: 14, tier: extended, prereqs: [M7.1, M5.3]}
+
+# --- Estadística ---
+- {id: S1.1, track: est, name: "Fundamentos de probabilidad", resource: "Blitzstein-Hwang cap. 1-2", hours: 14, tier: core}
+- {id: S1.2, track: est, name: "Variables aleatorias y distribuciones", resource: "Blitzstein-Hwang cap. 3 y 5", hours: 14, tier: core, prereqs: [S1.1, M1.2]}
+- {id: S1.3, track: est, name: "Esperanza y momentos", resource: "Blitzstein-Hwang cap. 4 y 6", hours: 10, tier: core, prereqs: [S1.2]}
+- {id: S1.4, track: est, name: "Vectores aleatorios y normal multivariante", resource: "Blitzstein-Hwang cap. 7-9", hours: 16, tier: core, prereqs: [S1.3, M2.1]}
+- {id: S2.1, track: est, name: "Muestreo y distribuciones muestrales", resource: "Freedman + Blitzstein-Hwang", hours: 8, tier: core, prereqs: [S1.4]}
+- {id: S2.2, track: est, name: "Teoría asintótica (LGN y TCL)", resource: "Blitzstein-Hwang cap. 10", hours: 10, tier: core, prereqs: [S2.1]}
+- {id: S3.1, track: est, name: "Estimación (MCO, máxima verosimilitud, bayesiano)", resource: "POR DEFINIR (hueco inferencia)", hours: 16, tier: core, prereqs: [S2.2]}
+- {id: S3.2, track: est, name: "Contrastes e intervalos de confianza", resource: "POR DEFINIR (hueco inferencia)", hours: 12, tier: core, prereqs: [S3.1]}
+- {id: S3.3, track: est, name: "Regresión lineal", resource: "Wooldridge cap. 2-5", hours: 20, tier: core, prereqs: [S3.1, M5.1]}
+- {id: S3.4, track: est, name: "Series temporales (ARMA, VAR, cointegración)", resource: "POR DEFINIR (hueco)", hours: 24, tier: extended, prereqs: [S3.3, M6.2]}
+- {id: S4.1, track: est, name: "Teoría de la medida", resource: "Billingsley", hours: 40, tier: optional, prereqs: [M7.2]}
+- {id: S4.2, track: est, name: "Cálculo estocástico", resource: "Karatzas-Shreve", hours: 60, tier: optional, prereqs: [S4.1]}
+
+# --- Programación ---
+- {id: P1.1, track: prog, name: "Python básico", resource: "Think Python", hours: 25, tier: core}
+- {id: P1.2, track: prog, name: "NumPy, pandas y limpieza de datos", resource: "Coding for Economists", hours: 20, tier: core, prereqs: [P1.1]}
+- {id: P1.3, track: prog, name: "Visualización de datos", resource: "Coding for Economists", hours: 8, tier: core, prereqs: [P1.2]}
+- {id: P2.1, track: prog, name: "Aprendizaje supervisado (LASSO, Ridge, árboles, ensembles)", resource: "ISLP (hueco)", hours: 24, tier: extended, prereqs: [P1.3, S1.3]}
+- {id: P2.2, track: prog, name: "Aprendizaje no supervisado (k-means, PCA)", resource: "ISLP (hueco)", hours: 10, tier: extended, prereqs: [P2.1]}
+- {id: P3.1, track: prog, name: "R: lenguaje y programación", resource: "The Art of R Programming", hours: 20, tier: core, prereqs: [P1.3]}
+- {id: P3.2, track: prog, name: "R: análisis exploratorio y visualización", resource: "R for Data Science", hours: 20, tier: core, prereqs: [P3.1]}
+- {id: P4.1, track: prog, name: "Git y LaTeX", resource: "POR DEFINIR", hours: 8, tier: core}
+- {id: P4.2, track: prog, name: "Replicaciones QuantEcon (prog. dinámica, Markov, series)", resource: "QuantEcon", hours: 30, tier: extended, prereqs: [P1.3, M5.3]}
