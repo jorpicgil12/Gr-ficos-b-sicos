@@ -88,7 +88,16 @@ with tab_progress:
     base_week = baseline.assign(week=baseline.date.dt.to_period("W").dt.start_time).groupby("week")["minutes"].sum()/60
     real_week = study.assign(week=pd.to_datetime(study.date).dt.to_period("W").dt.start_time).groupby("week")["hours"].sum() if len(study) else pd.Series(dtype=float)
     weekly = pd.concat([base_week.rename("Plan"), real_week.rename("Real")], axis=1).fillna(0).rename_axis("Semana").reset_index()
-    st.bar_chart(weekly.set_index("Semana"), height=280)
+    # Tabla semanal sin st.bar_chart: evita cargar Altair en tiempo de ejecución.
+    weekly["Semana"] = weekly["Semana"].dt.strftime("%d/%m/%Y")
+    st.dataframe(weekly[["Semana", "Plan", "Real"]].round(1),
+                 hide_index=True, use_container_width=True)
+    if len(weekly):
+        last_week = weekly.iloc[-1]
+        st.caption(
+            f"Última semana del plan mostrado: {last_week['Plan']:.1f} h planificadas "
+            f"y {last_week['Real']:.1f} h registradas."
+        )
     st.subheader("Repasos pendientes (próximos 14 días)")
     review_rows = []
     completed = topics[topics.status == "Completado"]
