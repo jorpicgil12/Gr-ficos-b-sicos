@@ -1,0 +1,17 @@
+asignaturas:
+  - {nombre: Cálculo, area: mat, libros: [{key: Stewart, titulo: "Calculus (8th ed.)", autor: "James Stewart", rol: principal}, {key: null, titulo: "Calculus", autor: "Tom M. Apostol", rol: apoyo}]}
+  - {nombre: Álgebra lineal, area: mat, libros: [{key: Axler, titulo: "Linear Algebra Done Right", autor: "Sheldon Axler", rol: principal}]}
+  - {nombre: Análisis matemático, area: mat, libros: [{key: Abbott, titulo: "Understanding Analysis", autor: "Stephen Abbott", rol: principal}, {key: Apostol, titulo: "Mathematical Analysis (2nd ed., 1974)", autor: "Tom M. Apostol", rol: avanzado}]}
+  - {nombre: Optimización, area: mat, libros: [{key: Sundaram, titulo: "A First Course in Optimization Theory", autor: "Rangarajan K. Sundaram", rol: principal}]}
+  - {nombre: Ecuaciones diferenciales, area: mat, libros: [{key: Tenenbaum, titulo: "Ordinary Differential Equations", autor: "Morris Tenenbaum y Harry Pollard", rol: principal}]}
+  - {nombre: Probabilidad y estadística básica, area: est, libros: [{key: Blitzstein, titulo: "Introduction to Probability", autor: "Joseph K. Blitzstein y Jessica Hwang", rol: principal}, {key: Freedman, titulo: "Statistics (4th ed.)", autor: "David Freedman, Robert Pisani y Roger Purves", rol: apoyo}]}
+  - {nombre: Probabilidad avanzada y procesos estocásticos, area: est, libros: [{key: Billingsley, titulo: "Probability and Measure", autor: "Patrick Billingsley", rol: avanzado}, {key: Karatzas, titulo: "Brownian Motion and Stochastic Calculus", autor: "Ioannis Karatzas y Steven Shreve", rol: avanzado}]}
+  - {nombre: Econometría, area: est, libros: [{key: Wooldridge, titulo: "Introductory Econometrics: A Modern Approach (3rd ed., 2006)", autor: "Jeffrey M. Wooldridge", rol: principal}]}
+  - {nombre: Programación en Python, area: prog, libros: [{key: "Think Python", titulo: "Think Python", autor: "Allen B. Downey", rol: principal}, {key: "Coding for Economists", titulo: "Coding for Economists", autor: "Arthur Turrell", rol: principal, url: "https://aeturrell.github.io/coding-for-economists/"}, {key: QuantEcon, titulo: "QuantEcon lectures", autor: "QuantEcon", rol: aplicado, url: "https://quantecon.org/lectures/"}]}
+  - {nombre: Programación en R, area: prog, libros: [{key: "Art of R", titulo: "The Art of R Programming", autor: "Norman Matloff", rol: principal}, {key: "R for Data Science", titulo: "R for Data Science", autor: "Hadley Wickham et al.", rol: principal}]}
+huecos:
+  - "Ecuaciones en diferencias (temas M6.1 y M6.2)"
+  - "Inferencia estadística: estimación y contrastes (S3.1 y S3.2)"
+  - "Series temporales (S3.4)"
+  - "Aprendizaje automático (P2.1 y P2.2)"
+  - "Git y LaTeX (P4.1)"
