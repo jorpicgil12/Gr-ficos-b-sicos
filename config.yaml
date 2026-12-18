@@ -1,0 +1,29 @@
+# Ajusta estas fechas y horas a tu situación real (son valores de partida).
+start: 2027-02-01
+end: 2027-08-31
+buffer: 0.15
+block: 90
+include_optional: false
+phases:
+  - from: 2027-02-01
+    share: {mat: 0.40, est: 0.30, prog: 0.30}
+    weekly: {mon: 1.5, tue: 1.5, wed: 1.5, thu: 1.5, fri: 1.5, sat: 2.5}
+  - from: 2027-06-01
+    share: {mat: 0.35, est: 0.35, prog: 0.30}
+    weekly: {mon: 4, tue: 4, wed: 4, thu: 4, fri: 4, sat: 5, sun: 5}
+groups:
+  M1: Cálculo de una variable
+  M2: Álgebra lineal
+  M3: Análisis de Rⁿ
+  M4: Cálculo multivariable
+  M5: Optimización estática
+  M6: Ecuaciones en diferencias y diferenciales
+  M7: Análisis avanzado
+  S1: Probabilidad
+  S2: Muestreo y asintótica
+  S3: Inferencia, regresión y series temporales
+  S4: Medida y procesos estocásticos
+  P1: Python
+  P2: Aprendizaje automático
+  P3: R
+  P4: Herramientas y aplicaciones
